@@ -1,0 +1,26 @@
+import Link from "next/link";
+
+export default function Navbar() {
+  return (
+    <nav className="flex items-center justify-between px-6 py-4 border-b">
+      <div>
+        <Link href="/" className="text-xl font-bold">
+          Techshaf
+        </Link>
+      </div>
+
+      <div className="flex gap-6">
+        <Link href="/">Home</Link>
+        <Link href="/about">About</Link>
+        <Link href="/services">Services</Link>
+        <Link href="/contact">Contact</Link>
+      </div>
+
+      <div>
+        <button className="bg-white text-black px-4 py-2 rounded">
+          Get Audit
+        </button>
+      </div>
+    </nav>
+  );
+}
