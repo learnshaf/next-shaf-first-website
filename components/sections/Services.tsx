@@ -1,21 +1,8 @@
 import ServiceCard from "../ui/ServiceCard";
 import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
+import { services } from "@/data/services";
 
-const services = [
-    {
-        title: "Website Development",
-        description: "Modern Websites for Business." ,
-    },
-    {
-        title: "SEO Services",
-        description: "Improve Search Ranking and Traffic" ,
-    },
-    {
-        title: "Google Map Ranking",
-        description: "Rank Higher in Local Search results" ,
-    },
-];
 
 
 export default function Services(){
@@ -31,7 +18,8 @@ export default function Services(){
                 {services.map((service) => (
                     <ServiceCard key={service.title}
                     title={service.title}
-                    description={service.description}/>   
+                    description={service.description}
+                    icon={service.icon}/>   
                 ))}
 
             </div>
