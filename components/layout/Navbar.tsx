@@ -1,13 +1,14 @@
 import Link from "next/link";
+import Logo from "../ui/Logo";
 
 export default function Navbar() {
   return (
     <nav className="flex items-center justify-between px-6 py-4 border-b">
-      <div>
+      
         <Link href="/" className="text-xl font-bold">
-          Techshaf
+           <Logo />
         </Link>
-      </div>
+      
 
       <div className="flex gap-6">
         <Link href="/">Home</Link>

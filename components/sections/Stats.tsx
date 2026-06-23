@@ -2,6 +2,7 @@ import Card from "../ui/Card";
 import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
 import { stats } from "@/data/stats";
+import StatsCard from "../ui/StatsCard";
 
 export default function Stats(){
    return(
@@ -16,10 +17,8 @@ export default function Stats(){
 
             {
                 stats.map((item) =>(
-                    <Card key={item.label}>
-                        <h3 className="text-4xl font-bold">{item.number}</h3>
-                        <p className="text-gray-500 mt-2">{item.label}</p>
-                    </Card>
+                    <StatsCard number={item.number}
+                    label={item.label} />
                 ))
             }
 
